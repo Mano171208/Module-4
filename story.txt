@@ -1,0 +1,5 @@
+The sun rises in the east.
+A boy is playing in the park.
+Today is a great day.
+Learning Python is fun.
+Practice makes perfect.
